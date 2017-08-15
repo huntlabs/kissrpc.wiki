@@ -10,6 +10,14 @@
     4. Message type names must be uppercase first, type members must be marked with serial numbers, otherwise they cannot be compiled 	
     5. The function parameter list can only be one, or else it cannot be compiled
 
+#### IDL Example
+
+1. client test: "IDL-Example/client/"
+
+2. server test: "IDL-Example/server/"
+
+3. idl protocol: "IDL-Example/kiss-idl"
+
 # IDL Supported type
 
 IDL                 |           D lang
