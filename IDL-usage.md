@@ -9,3 +9,23 @@
     3. At the same time output client and server file code, only need to copy to the corresponding client and server directory.
     4. Message type names must be uppercase first, type members must be marked with serial numbers, otherwise they cannot be compiled 	
     5. The function parameter list can only be one, or else it cannot be compiled
+
+# IDL Supported type
+
+IDL                 |           D lang
+--------------------|---------------------
+bool                |           bool
+byte                |           byte
+ubyte               |           ubyte
+short               |           short
+ushort		    |		ushort
+int                 |           int
+uint                |           uint
+long                |	    	long    
+ulong               |           ulong
+float               |           float
+double              |           double
+char                |           char
+string              |           string
+[]                  |           DynamicArrayList
+@message      	    |	    	struct
