@@ -18,7 +18,7 @@
 * setting all logs to file
 1. call function: ```setOutputLogPath("./info.log")```
 
-* code mode
+* code demo
 ```
 import KissRpc.Logs;
 logFormatDebug("debug");
