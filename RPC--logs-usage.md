@@ -14,6 +14,9 @@
 3. logError(...)
 4. logCritical(...)
 5. logFatal(...)
+*  debug log(versions:["RpcDebug"])
+1. deWritefln(...)
+2. deWriteln(....)
 
 * setting all logs to file
 1. call function: ```setOutputLogPath("./info.log")```
@@ -21,7 +24,7 @@
 * code demo
 ```
 import KissRpc.Logs;
-logFormatDebug("debug");
+deWriteln("debug");
 logInfo("info");
 logError("errro");
 ```
