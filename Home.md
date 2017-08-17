@@ -12,11 +12,10 @@
 6. Support pipeline data compression, dynamic data compression, request data compression, flexible use of a wide range of scenarios.
 
 ##### testing environment
-
-environment：ubuntu 16.04 lts(64位)
-Hardware：xeon cpu e3-1230@3.3GHz x 8
-Memory：8G
-network:localhost(Local loopback)
+* environment：ubuntu 16.04 lts(64位)
+* Hardware：xeon cpu e3-1230@3.3GHz x 8
+* Memory：8G
+* Network:localhost(Local loopback)
 
 ![](http://e222f542.wiz03.com/share/resources/c2937bf1-2e53-4f21-902b-65aa23346dd8/index_files/55508328.png)
 
